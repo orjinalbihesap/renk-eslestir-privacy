@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Renk Eşleştir</title>
+<meta name="description" content="Renk Eşleştir Android uygulaması gizlilik politikası (AdMob, yerel skor).">
+<style>
+  :root { color-scheme: light dark; --ink: #1d1b16; --mute: #5c574c; --bg: #f7f4ee; --card: #fff; --line: #ddd7c8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #f3efe4; --mute: #a39d8c; --bg: #15130f; --card: #201d17; --line: #38342a; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 3rem;
+  }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.35rem; }
+  h2 { font-size: 1.15rem; margin: 1.75rem 0 0.5rem; }
+  p, li { color: var(--ink); }
+  .meta { color: var(--mute); font-size: 0.95rem; margin: 0 0 1.5rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  a { color: inherit; }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--mute);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gizlilik Politikası</h1>
+  <p class="meta">
+    Uygulama: <strong>Renk Eşleştir</strong><br>
+    Paket adı: <code>com.renkeslestir.app</code> (Android)<br>
+    Son güncelleme: <time datetime="2026-12-05">5 Aralık 2026</time>
+  </p>
+
+  <p>
+    Bu gizlilik politikası, <strong>Renk Eşleştir</strong> adlı Android uygulamasının
+    (“Uygulama”) hangi bilgileri işlediğini ve reklamların nasıl çalıştığını açıklar.
+    Uygulama Capacitor ile paketlenmiş bir oyundur; Google Play üzerinden dağıtılır.
+  </p>
+
+  <h2>1. Toplanan veya işlenen veriler</h2>
+  <ul>
+    <li>
+      <strong>Yerel en iyi skor:</strong> Cihazınızda yalnızca
+      <code>localStorage</code> ile saklanır. Bu skor sunucuya gönderilmez;
+      hesap veya bulut senkronizasyonu yoktur.
+    </li>
+    <li>
+      <strong>Reklamlar (Google AdMob):</strong> Uygulama, oyun bittiğinde
+      tam ekran (interstitial) reklam göstermek için Google AdMob kullanır.
+      Google; reklamların sunulması, ölçülmesi ve (izin verilen durumlarda)
+      kişiselleştirilmesi için cihaz bilgileri, reklam kimliği (Advertising ID)
+      ve benzer teknik verileri işleyebilir.
+    </li>
+    <li>
+      <strong>Onay / UMP:</strong> Avrupa Ekonomik Alanı ve Birleşik Krallık’ta
+      Google’ın User Messaging Platform (UMP) aracıyla reklam rızası istenebilir.
+    </li>
+  </ul>
+  <p>
+    Uygulama <strong>giriş / hesap</strong> istemez. Ad, e-posta, telefon veya
+    konum gibi kişisel kimlik bilgilerini kendi sunucularımızda toplamayız.
+    Firebase veya başka bir skor/liderboard backend’i kullanılmaz.
+  </p>
+
+  <h2>2. Verilerin kullanımı</h2>
+  <ul>
+    <li>Yerel skor yalnızca oyun deneyimi için (en iyi puanı göstermek) kullanılır.</li>
+    <li>AdMob reklamları uygulamanın ücretsiz sunulmasını desteklemek içindir.</li>
+  </ul>
+
+  <h2>3. Üçüncü taraflar</h2>
+  <p>
+    Reklam hizmeti sağlayıcısı: <strong>Google AdMob / Google LLC</strong>.
+    Google’ın verileri nasıl işlediği için bakınız:
+  </p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
+    <li><a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer">AdMob ve gizlilik</a></li>
+  </ul>
+  <p>
+    Cihazınızın reklam kimliğini Android ayarlarından sıfırlayabilir veya
+    (cihaz / bölgeye göre) kişiselleştirilmiş reklamları sınırlayabilirsiniz.
+  </p>
+
+  <h2>4. Verilerin saklanması</h2>
+  <p>
+    En iyi skor cihazınızda kalır; uygulamayı kaldırmak veya uygulama verilerini
+    temizlemek bu kaydı siler. AdMob’un işlediği verilerin saklama süreleri
+    Google’ın politikalarına tabidir.
+  </p>
+
+  <h2>5. Çocuklar</h2>
+  <p>
+    Uygulama herkese açık bir eğlence oyunudur; 13 yaşın altındaki çocuklardan
+    bilerek kişisel veri toplamayız. Reklam içeriği Google AdMob politikalarına
+    tabidir.
+  </p>
+
+  <h2>6. Politika değişiklikleri</h2>
+  <p>
+    Bu metin güncellenebilir. Önemli değişikliklerde bu sayfadaki
+    “Son güncelleme” tarihi yenilenir.
+  </p>
+
+  <h2>7. İletişim</h2>
+  <p>
+    Gizlilik ile ilgili sorularınız için:
+  </p>
+  <p>
+    <strong>BARIŞ AÇAR</strong><br>
+    E-posta: <em>[buraya e-posta adresinizi yazın]</em><br>
+    Uygulama: Renk Eşleştir (<code>com.renkeslestir.app</code>)
+  </p>
+
+  <footer>
+    Bu sayfa Google Play ve AdMob’da gizlilik politikası URL’si olarak
+    herkese açık bir adreste (ör. GitHub Pages) yayınlanmak üzere hazırlanmıştır.
+  </footer>
+</main>
+</body>
+</html>
